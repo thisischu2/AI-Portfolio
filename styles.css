@@ -87,7 +87,7 @@ h1{font:800 clamp(4rem,15vw,10.5rem)/.86 var(--display);letter-spacing:-.045em;m
 .chrome i{width:10px;height:10px;border-radius:50%;background:#cbbfa8}
 .chrome i:first-child{background:var(--red)}
 .chrome span{margin-left:10px;font:400 .72rem/1 var(--mono);color:#6c6656;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.shot img{width:100%;height:auto}
+.shot img{width:100%;height:auto;max-height:680px;object-fit:cover;object-position:top}
 .shot a{display:block}
 .placeholder{display:none}
 .shot.missing a{display:none}
