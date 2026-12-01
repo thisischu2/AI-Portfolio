@@ -7,18 +7,19 @@
 <meta name="description" content="AI portfolio of Chu Ihenacho, J.D. Candidate at Howard University School of Law: legal AI tools built with Claude.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#07080c">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="masthead">
   <div class="wrap masthead-row">
-    <a class="monogram" href="#top" aria-label="Back to top">C<span>I</span></a>
+    <a class="brand" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="3" r="1.6"/><circle cx="20" cy="16.5" r="1.6"/><circle cx="4" cy="16.5" r="1.6"/></svg><span>CHU <b>IHENACHO</b></span></a>
     <nav aria-label="Exhibits">
-      <a href="#exhibit-a"><b>A</b> Briefing</a>
-      <a href="#exhibit-b"><b>B</b> DealDomino</a>
-      <a href="#exhibit-c"><b>C</b> 6ix Degrees</a>
+      <a href="#exhibit-a" style="--c:var(--a)"><i></i><span>Briefing</span></a>
+      <a href="#exhibit-b" style="--c:var(--b)"><i></i><span>DealDomino</span></a>
+      <a href="#exhibit-c" style="--c:var(--c6)"><i></i><span>6ix Degrees</span></a>
     </nav>
   </div>
 </header>
@@ -26,37 +27,68 @@
 <main id="top">
 
   <!-- ============ COVER / PROFILE ============ -->
-  <section class="cover wrap">
-    <p class="docket">AI &amp; Legal Reasoning Portfolio <span>·</span> Howard University School of Law</p>
-    <h1>Chu<br>Ihenacho</h1>
-    <p class="credential">J.D. Candidate, 2027</p>
-
-    <div class="cover-grid">
-      <div class="recital">
-        <h2 class="label">Focus</h2>
-        <p>I intend to begin my legal career doing corporate transactional work, starting with a focus on <strong>public mergers &amp; acquisition deals</strong>.</p>
-      </div>
-      <div class="recital">
-        <h2 class="label">How I work with AI</h2>
-        <p>I believe artificial intelligence is this generation’s defining technological advancement, just as the internet and cable television in generations prior. My use case is centered on <em>streamlining the mundane to spend time as a visionary</em>. In the corporate legal context, much work on the junior level has been done through drowning in diligence documents, some of which has already been passed on to AI. I see greater opportunities to grow in that space and ultimately leaving time for junior associates, like myself, to provide value at all levels of the deal process.</p>
-      </div>
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="pill"><span class="dot"></span>J.D. Candidate 2027 · Howard University School of Law</p>
+      <h1>Chu Ihenacho<span>.</span></h1>
+      <p class="hero-sub">Future M&amp;A lawyer building AI tools that <em>streamline the mundane</em> so junior associates can spend their time as visionaries.</p>
+      <div class="hero-ctas"><a class="btn primary" href="#exhibits">View the work</a><a class="btn ghost" href="#profile">How I work with AI</a></div>
     </div>
+    <div class="constellation" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="g0"><stop offset="0" stop-color="#8b7bff" stop-opacity=".55"/><stop offset="1" stop-color="#8b7bff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="150" class="orbit"/><circle cx="200" cy="200" r="95" class="orbit"/>
+        <circle cx="200" cy="200" r="120" fill="url(#g0)"/>
+        <line x1="200" y1="200" x2="200" y2="62" class="edge" style="--c:#f5b74a"/>
+        <line x1="200" y1="200" x2="330" y2="270" class="edge" style="--c:#2ad4c4"/>
+        <line x1="200" y1="200" x2="72" y2="275" class="edge" style="--c:#8b7bff"/>
+        <line x1="200" y1="62" x2="330" y2="270" class="edge faint"/><line x1="330" y1="270" x2="72" y2="275" class="edge faint"/><line x1="72" y1="275" x2="200" y2="62" class="edge faint"/>
+        <g class="node" style="--c:#f5b74a"><circle cx="200" cy="62" r="9"/><text x="200" y="36">BRIEFING</text></g>
+        <g class="node" style="--c:#2ad4c4"><circle cx="330" cy="270" r="9"/><text x="330" y="300">DEALDOMINO</text></g>
+        <g class="node" style="--c:#8b7bff"><circle cx="72" cy="275" r="9"/><text x="72" y="305">6IX DEGREES</text></g>
+        <circle cx="200" cy="200" r="30" class="core"/><text x="200" y="207" class="core-t">CI</text>
+      </svg>
+    </div>
+  </section>
 
-    <ol class="schedule" aria-label="Schedule of exhibits">
-      <li><a href="#exhibit-a"><span class="ex">Exhibit A</span><span class="nm">Daily AI &amp; Law Practice Briefing</span><span class="tg">Claude Cowork</span></a></li>
-      <li><a href="#exhibit-b"><span class="ex">Exhibit B</span><span class="nm">DEALDOMINO</span><span class="tg">Claude Artifact</span></a></li>
-      <li><a href="#exhibit-c"><span class="ex">Exhibit C</span><span class="nm">6IX DEGREES</span><span class="tg">Claude Code</span></a></li>
+  <section class="stats wrap" aria-label="At a glance">
+    <div><b>3</b><span>AI tools shipped</span></div>
+    <div><b>8/8</b><span>DealDomino test scenarios passing</span></div>
+    <div><b>7:00</b><span>Daily briefing run, a.m.</span></div>
+    <div><b>0</b><span>AI calls inside 6ix Degrees, by design</span></div>
+  </section>
+
+  <section class="profile wrap" id="profile">
+    <div class="panel focus">
+      <p class="eyebrow">Focus</p>
+      <p class="big">Corporate transactional work, starting with <strong>public mergers &amp; acquisitions</strong>.</p>
+    </div>
+    <div class="panel">
+      <p class="eyebrow">How I work with AI</p>
+      <p>I believe artificial intelligence is this generation’s defining technological advancement, just as the internet and cable television in generations prior. My use case is centered on <em>streamlining the mundane to spend time as a visionary</em>. In the corporate legal context, much work on the junior level has been done through drowning in diligence documents, some of which has already been passed on to AI. I see greater opportunities to grow in that space and ultimately leaving time for junior associates, like myself, to provide value at all levels of the deal process.</p>
+    </div>
+  </section>
+
+  <section class="index wrap" id="exhibits">
+    <p class="eyebrow">Schedule of exhibits</p>
+    <ol class="schedule">
+      <li style="--c:var(--a)"><a href="#exhibit-a"><span class="ex">A</span><span class="nm">Daily AI &amp; Law Practice Briefing</span><span class="tg">Claude Cowork · scheduled</span></a></li>
+      <li style="--c:var(--b)"><a href="#exhibit-b"><span class="ex">B</span><span class="nm">DEALDOMINO</span><span class="tg">Claude Artifact · live AI</span></a></li>
+      <li style="--c:var(--c6)"><a href="#exhibit-c"><span class="ex">C</span><span class="nm">6IX DEGREES</span><span class="tg">Claude Code · web app</span></a></li>
     </ol>
   </section>
 
   <!-- ============ EXHIBIT A ============ -->
-  <article class="exhibit" id="exhibit-a">
+  <article class="exhibit" id="exhibit-a" style="--c:var(--a)">
     <div class="wrap">
-      <div class="tab">Exhibit A</div>
+      <div class="tab"><span>Exhibit</span>A</div>
       <header class="ex-head">
         <p class="kicker">Scheduled Claude Cowork briefing</p>
         <h2>Daily AI &amp; Law Practice Briefing</h2>
         <p class="lede">A scheduled Claude Cowork briefing for law students and junior lawyers who want to track AI developments that could affect their practice, with a focus on M&amp;A and private equity.</p>
+        <ul class="chips"><li>Claude Cowork</li><li>Daily · 7:00 a.m.</li><li>24-hour window</li><li>Primary sources first</li></ul>
         <a class="cta" href="https://claude.ai/artifact/FS25Rgv3KX8Dw5W2iNTCzm" target="_blank" rel="noopener">Open the briefing <span aria-hidden="true">↗</span></a>
       </header>
 
@@ -91,14 +123,15 @@
   </article>
 
   <!-- ============ EXHIBIT B ============ -->
-  <article class="exhibit alt" id="exhibit-b">
+  <article class="exhibit" id="exhibit-b" style="--c:var(--b)">
     <div class="wrap">
-      <div class="tab">Exhibit B</div>
+      <div class="tab"><span>Exhibit</span>B</div>
       <header class="ex-head">
         <p class="kicker">Interactive Claude Artifact · v1.1</p>
         <h2>DEALDOMINO</h2>
         <p class="motto">One Change. Every Consequence.</p>
         <p class="lede">An AI-powered transactional analysis tool that helps corporate attorneys understand how a proposed contractual change can affect an entire M&amp;A transaction. Rather than simply identifying revised language, it traces potential consequences across related contractual provisions, transaction economics, and financing arrangements.</p>
+        <ul class="chips"><li>Claude Artifact</li><li>Live AI analysis</li><li>1st / 2nd / 3rd-order effects</li><li>8 test scenarios</li></ul>
         <a class="cta" href="https://claude.ai/artifact/X43hDxt93VMwS5gVq5HkjA" target="_blank" rel="noopener">Open DEALDOMINO 1.1 <span aria-hidden="true">↗</span></a>
       </header>
 
@@ -135,13 +168,14 @@
   </article>
 
   <!-- ============ EXHIBIT C ============ -->
-  <article class="exhibit" id="exhibit-c">
+  <article class="exhibit" id="exhibit-c" style="--c:var(--c6)">
     <div class="wrap">
-      <div class="tab">Exhibit C</div>
+      <div class="tab"><span>Exhibit</span>C</div>
       <header class="ex-head">
         <p class="kicker">Personal relationship management app · built with Claude Code</p>
         <h2>6IX DEGREES</h2>
         <p class="lede">A mobile-friendly web application designed to help users organize personal relationships, preserve meaningful interactions, visualize their networks, and identify potential opportunities for introductions. Designed for everyday use outside the legal profession.</p>
+        <ul class="chips"><li>Claude Code</li><li>Mobile-first web app</li><li>Deterministic rules</li><li>Local data, works offline</li></ul>
         <a class="cta" href="https://thisischu2.github.io/AI-Project-1/" target="_blank" rel="noopener">Open the app <span aria-hidden="true">↗</span></a>
       </header>
 
@@ -175,10 +209,10 @@
 
 <footer class="signature">
   <div class="wrap">
-    <p class="witness">In witness whereof</p>
-    <p class="sig">Chu Ihenacho</p>
-    <p class="sigline">J.D. Candidate, 2027 · Howard University School of Law</p>
-    <p class="fine"><a href="#top">Return to cover ↑</a></p>
+    <p class="eyebrow">In witness whereof</p>
+    <p class="sig">Chu Ihenacho<span>.</span></p>
+    <p class="sigline">J.D. Candidate 2027 · Howard University School of Law</p>
+    <p class="fine"><a href="#top">Back to top ↑</a><span>Built with Claude · Hosted on GitHub Pages</span></p>
   </div>
 </footer>
 
